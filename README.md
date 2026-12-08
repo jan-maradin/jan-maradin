@@ -25,6 +25,6 @@ Pilot results:
 
 **[Car Alliance case study](https://github.com/jan-maradin/caralliance-case-study)**: AI email operations and price monitoring
 
-LLM-driven handling of a car rental company's inbox, with human approval and a read-only production booking system. In a two-week shadow run on the real inbox, it made 85 decisions, and 99 % of the human-reviewed ones were correct, with 0 wrong. It also includes hourly competitor price monitoring across 42 locations with a Looker Studio dashboard. Built in a team of two.
+LLM-driven handling of a car rental company's inbox, with human approval and a read-only production booking system. The first version has been in production since April 2026. The rebuilt v2 ran in shadow on the real inbox: it made 85 decisions, and 99 % of the human-reviewed ones were correct, with 0 wrong. It also includes hourly competitor price monitoring across 42 locations with a Looker Studio dashboard. Built in a team of two.
 
 `n8n` `LLM classification` `Postgres` `Looker Studio`

@@ -18,7 +18,7 @@ Finds companies with a fresh reason to buy, backs every claim with a source and 
 
 Pilot results:
 - 224/225 profile claims correct in a manual review;
-- trigger radar 95 % precise at $0.075 per trigger;
+- trigger radar 95 % precise on its first live run;
 - 300+ tests, and evals with a frozen holdout.
 
 `Python` `Next.js` `Supabase` `xAI Grok` `evals`

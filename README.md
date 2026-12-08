@@ -12,7 +12,7 @@ A hunting club plans a driven hunt on a LiDAR terrain map: stands, invitations, 
 
 `React` `TypeScript` `Supabase (PostGIS, RLS)` `PWA / IndexedDB` `three.js` `Python LiDAR pipeline` `Cloudflare`
 
-**leadgen**: evidence-first B2B lead discovery 
+**[leadgen](https://github.com/jan-maradin/leadgen-case-study)**: evidence-first B2B lead discovery 
 
 Finds companies with a fresh reason to buy, backs every claim with a source and a verbatim quote, and drafts a first email that a human approves. Built for PrTronic (industrial displays, LED).
 
